@@ -1,6 +1,6 @@
-versao=2.20
+versao=2.21
 arquivo=A3TesteHardware.zip
-sha256=ccc43180d0ef057a6f9335260ef5f923bbb82f83c6dd858a09227cd0888b2b0e
+sha256=33f344f0a8607accf6ca6a6ea463dc8d0413b0f38ae0368e1553a3de5a710dc8
+novidade=Prime95: agora é baixado direto do site oficial (sem winget), o que resolve a instalação que falhava
 novidade=Atualização: corrigido o erro "arquivo sendo usado por outro processo" ao atualizar
-novidade=Teste básico: novo botão na tela Início, com programas mais leves (Cinebench, A3 Memória e GpuTest) para notebooks e PCs simples
-novidade=Prime95: corrigida a instalação e a desinstalação
+novidade=Teste básico: novo botão na tela Início, com programas mais leves para notebooks e PCs simples
