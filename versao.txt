@@ -1,7 +1,6 @@
-versao=2.19
+versao=2.20
 arquivo=A3TesteHardware.zip
-sha256=1cf856b3694604b234dcfe3414d37282a8c19ac0dcb03a8cacda18fd404c17d2
-novidade=Prime95: corrigida a instalação que falhava depois de uma desinstalação pela metade (o programa limpa o registro antigo e instala de novo)
-novidade=Desinstalar: programas portáteis (Prime95) agora são removidos por completo, com a pasta
-novidade=Programas: quando o winget falha, a mensagem explica o motivo em português
-novidade=Novo botão "Teste básico" na tela Início: programas mais leves (Cinebench, A3 Memória e GpuTest) para notebooks e PCs simples
+sha256=ccc43180d0ef057a6f9335260ef5f923bbb82f83c6dd858a09227cd0888b2b0e
+novidade=Atualização: corrigido o erro "arquivo sendo usado por outro processo" ao atualizar
+novidade=Teste básico: novo botão na tela Início, com programas mais leves (Cinebench, A3 Memória e GpuTest) para notebooks e PCs simples
+novidade=Prime95: corrigida a instalação e a desinstalação
