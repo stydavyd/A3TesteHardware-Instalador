@@ -1,6 +1,6 @@
-versao=2.21
+versao=2.22
 arquivo=A3TesteHardware.zip
-sha256=33f344f0a8607accf6ca6a6ea463dc8d0413b0f38ae0368e1553a3de5a710dc8
-novidade=Prime95: agora é baixado direto do site oficial (sem winget), o que resolve a instalação que falhava
-novidade=Atualização: corrigido o erro "arquivo sendo usado por outro processo" ao atualizar
+sha256=9a83b32d02bd4bb7aaa0d96398bd81b35e9943cf280044c5baef4aebd09fa6fa
+novidade=Cinebench e FurMark: agora são baixados direto do site oficial (sem winget), como o Prime95
+novidade=Prime95: baixado direto do site oficial, o que resolve a instalação que falhava
 novidade=Teste básico: novo botão na tela Início, com programas mais leves para notebooks e PCs simples
