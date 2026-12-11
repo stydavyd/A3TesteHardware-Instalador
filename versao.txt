@@ -1,0 +1,6 @@
+versao=2.18
+arquivo=A3TesteHardware.zip
+sha256=41d47e9da869d291911098f6df2b5e0e7635fd5427d40ece6bf0520ce234152a
+novidade=Atualização automática: o programa procura versão nova ao abrir e se atualiza sozinho
+novidade=Clique em "Versão" embaixo do menu para procurar atualização na hora
+novidade=Suas configurações do ferramentas.ini continuam; só entram as opções novas
